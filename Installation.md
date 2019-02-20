@@ -1,5 +1,6 @@
 # Installation
 > Simply download the file above, and drop it into your plugins folder. That's it!
+
 Original installation instructions by nisovin
 
 ## Converting
